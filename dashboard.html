@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="shop.css">
+    <title>Tableau de bord - APP-SHOP</title>
+</head>
+<body>
+    <div class="wrapper">
+        <nav class="navigation">
+            <div class="logo">Code<>H</div>
+            <div class="nav-links">
+                <a href="accueil.html">Accueil</a>
+                <a href="dashboard.html" class="active">Tableau de bord</a>
+                <a href="profil.html">Profil</a>
+                <a href="shop.html">Boutique</a>
+            </div>
+        </nav>
+        
+        <main class="main-content">
+            <h1>Tableau de bord</h1>
+            
+            <section class="dashboard-stats">
+                <div class="stat-card">
+                    <h3>Commandes récentes</h3>
+                    <div class="stat-number">12</div>
+                    <p>Ce mois-ci</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Favoris</h3>
+                    <div class="stat-number">28</div>
+                    <p>Produits enregistrés</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Panier</h3>
+                    <div class="stat-number">3</div>
+                    <p>Articles en attente</p>
+                </div>
+            </section>
+            
+            <section class="recent-activity">
+                <h2>Activité récente</h2>
+                <div class="activity-list">
+                    <div class="activity-item">
+                        <span class="activity-date">Aujourd'hui</span>
+                        <span class="activity-desc">Nouveau produit ajouté aux favoris</span>
+                    </div>
+                    <div class="activity-item">
+                        <span class="activity-date">Hier</span>
+                        <span class="activity-desc">Commande #1234 expédiée</span>
+                    </div>
+                    <div class="activity-item">
+                        <span class="activity-date">2 jours</span>
+                        <span class="activity-desc">Mise à jour du profil</span>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

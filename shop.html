@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="shop.css">
+    <title>APP-SHOP</title>
+</head>
+<body>
+    <div class="wrapper">
+        <nav class="navigation">
+            <div class="logo">Code<>H</div>
+            <div class="nav-links">
+                <a href="accueil.html">Accueil</a>
+                <a href="dashboard.html">Tableau de bord</a>
+                <a href="profil.html">Profil</a>
+                <a href="shop.html" class="active">Boutique</a>
+            </div>
+        </nav>
+        <div class="sec-container">
+            <input type="search" id="search" placeholder="rechercher vos produit...">
+            <button id="rechercher">rechercher</button>
+        </div>
+        <div id="btn">
+            <div class="btn">
+                <button class="btn-class">All</button>
+                <button class="btn-class">Topwear</button>
+                <button class="btn-class">Bottomwear</button>
+                <button class="btn-class">Jacket</button>
+                <button class="btn-class">Watch</button>
+            </div>
+            <div id="products"></div>
+        </div>
+    </div>
+    <script src="shop.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

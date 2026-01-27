@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="shop.css">
+    <title>Profil - APP-SHOP</title>
+</head>
+<body>
+    <div class="wrapper">
+        <nav class="navigation">
+            <div class="logo">Code<>H</div>
+            <div class="nav-links">
+                <a href="accueil.html">Accueil</a>
+                <a href="dashboard.html">Tableau de bord</a>
+                <a href="profil.html" class="active">Profil</a>
+                <a href="shop.html">Boutique</a>
+            </div>
+        </nav>
+        
+        <main class="main-content">
+            <h1>Mon Profil</h1>
+            
+            <section class="profile-section">
+                <div class="profile-header">
+                    <div class="avatar">
+                        <img src="https://picsum.photos/seed/avatar/150/150.jpg" alt="Avatar" class="avatar-img">
+                        <button class="change-avatar">Changer</button>
+                    </div>
+                    <div class="profile-info">
+                        <h2>Jean Dupont</h2>
+                        <p>Membre depuis 2024</p>
+                    </div>
+                </div>
+                
+                <div class="profile-form">
+                    <h3>Informations personnelles</h3>
+                    <form>
+                        <div class="form-group">
+                            <label for="nom">Nom</label>
+                            <input type="text" id="nom" value="Dupont">
+                        </div>
+                        <div class="form-group">
+                            <label for="prenom">Prénom</label>
+                            <input type="text" id="prenom" value="Jean">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" value="jean.dupont@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="telephone">Téléphone</label>
+                            <input type="tel" id="telephone" value="+33 6 12 34 56 78">
+                        </div>
+                        <button type="submit" class="save-btn">Enregistrer les modifications</button>
+                    </form>
+                </div>
+                
+                <div class="preferences">
+                    <h3>Préférences</h3>
+                    <div class="preference-item">
+                        <label>
+                            <input type="checkbox" checked>
+                            Recevoir les newsletters
+                        </label>
+                    </div>
+                    <div class="preference-item">
+                        <label>
+                            <input type="checkbox" checked>
+                            Notifications par email
+                        </label>
+                    </div>
+                    <div class="preference-item">
+                        <label>
+                            <input type="checkbox">
+                            Mode sombre
+                        </label>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
